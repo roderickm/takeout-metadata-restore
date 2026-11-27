@@ -1,0 +1,4 @@
+__pycache__/
+.pytest_cache/
+restore-log-*.tsv
+*.egg-info/
